@@ -11,14 +11,14 @@ repos:
     rev: 0.12.23
     hooks:
       - id: pip-compile
-        name: pip-compile requirements_base.in
-        args: [requirements_base.in, -o, requirements_base.txt]
-        files: ^requirements_base\.(in|txt)$
+        name: pip-compile mexico_nuevo_leon/requirements_base.in
+        args: [--directory, mexico_nuevo_leon, requirements_base.in, -o, requirements_base.txt]
+        files: ^mexico_nuevo_leon/requirements_base\.(in|txt)$
       - id: pip-compile
-        name: pip-compile requirements.in
-        args: [requirements.in, -o, requirements.txt]
-        files: ^requirements(_base)?\.(in|txt)$
+        name: pip-compile mexico_nuevo_leon/requirements.in
+        args: [--directory, mexico_nuevo_leon, requirements.in, -o, requirements.txt]
+        files: ^mexico_nuevo_leon/requirements(_base)?\.(in|txt)$
       - id: pip-compile
-        name: pip-compile requirements_dev.in
-        args: [requirements_dev.in, -o, requirements_dev.txt]
-        files: ^requirements(_base|_dev)\.(in|txt)$
+        name: pip-compile mexico_nuevo_leon/requirements_dev.in
+        args: [--directory, mexico_nuevo_leon, requirements_dev.in, -o, requirements_dev.txt]
+        files: ^mexico_nuevo_leon/requirements(_base|_dev)\.(in|txt)$
